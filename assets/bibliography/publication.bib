@@ -24,12 +24,27 @@
         url           = {https://arxiv.org/abs/2502.20383},
 }
 
-@misc{rawal2025benchmarkingcorrectnesssecuritymultiturn,
-      title={Benchmarking Correctness and Security in Multi-Turn Code Generation}, 
-      author={Ruchit Rawal and Jeffrey Yang Fan Chiang and Chihao Shen and Jeffery Siyuan Tian and Aastha Mahajan and Tom Goldstein and Yizheng Chen},
-      year={2025},
-      eprint={2510.13859},
-      archivePrefix={arXiv},
-      primaryClass={cs.SE},
-      url={https://arxiv.org/abs/2510.13859}, 
+@inproceedings{rawal-etal-2026-benchmarking,
+    title = "Benchmarking Correctness and Security in Multi-Turn Code Generation",
+    author = "Rawal, Ruchit and
+      Chiang, Jeffrey Yang Fan and
+      Shen, Chihao and
+      Tian, Jeffery Siyuan and
+      Mahajan, Aastha and
+      Goldstein, Tom and
+      Chen, Yizheng",
+    editor = "Lee, Hung-Yi and
+      Dev, Sunipa and
+      Li, Junyi Jessy and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.1988/",
+    doi = "10.18653/2026.emnlp-main.1988",
+    pages = "45222--45258",
+    ISBN = "979-8-89176-459-0",
+    abstract = "AI coding assistants powered by large language models (LLMs) have transformed software development, significantly boosting productivity. While existing benchmarks evaluate the correctness and security of LLM-generated code, they are limited to single-turn tasks that cannot capture the conversational nature of real-world development, where requirements evolve across turns and tools increasingly generate incremental diffs rather than complete programs. We introduce MT-Sec, the first benchmark to jointly evaluate correctness and security in multi-turn coding scenarios. MT-Sec covers four interaction types (expansion, editing, refactoring, and debugging) reflecting common development workflows. We construct multi-turn tasks using human-curated instructions and feedback-driven interactions grounded in dynamic test suites. Evaluating 31 LLMs and 3 agent scaffolds, we find that models struggle most with expansion and editing, but improve significantly in debugging when provided with feedback. Agent-based systems often underperform their base models in automated multi-turn settings due to brittle tool use. We also evaluate multi-turn code-diff generation, an unexplored but practical setting, and observe higher failure rates compared to full-program generation. Our findings underscore the need for multi-turn benchmarks to drive safer AI-assisted development."
 }
