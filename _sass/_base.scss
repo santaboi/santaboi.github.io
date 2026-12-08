@@ -308,7 +308,40 @@ blockquote {
 }
 
 .about-intro-copy {
+  --intro-link-color: #24516a;
   min-width: 0;
+
+  a {
+    color: var(--intro-link-color);
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--intro-link-color);
+      text-decoration: none;
+    }
+  }
+
+  .research-area {
+    text-decoration-line: underline;
+    text-decoration-color: var(--research-accent);
+    text-decoration-thickness: 0.14em;
+    text-underline-offset: 0.18em;
+    text-decoration-skip-ink: none;
+  }
+
+  .research-area--agents {
+    --research-accent: #4cb8c4;
+  }
+
+  .research-area--security {
+    --research-accent: #dfb76e;
+  }
+
+  .research-area--data {
+    --research-accent: #ee947e;
+  }
 
   .inline-school-logo {
     display: inline-block;
@@ -325,6 +358,10 @@ blockquote {
   p:last-child {
     margin-bottom: 0;
   }
+}
+
+html[data-theme="dark"] .about-intro-copy {
+  --intro-link-color: #b5ccdf;
 }
 
 @media (min-width: 576px) {
